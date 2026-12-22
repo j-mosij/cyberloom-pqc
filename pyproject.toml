@@ -1,0 +1,21 @@
+[project]
+name = "cyberloom-pqc"
+version = "0.1.0"
+description = "Hybrid X25519+ML-KEM-768 seals, PQC qurl, nested Bloch cyberloom lattice automata"
+requires-python = ">=3.10"
+dependencies = ["numpy", "cryptography"]
+
+[project.optional-dependencies]
+mlkem = ["liboqs-python"]
+viz = ["matplotlib"]
+all = ["liboqs-python", "matplotlib"]
+
+[project.scripts]
+cyberloom-pqc = "cyberloom_pqc.__main__:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["cyberloom_pqc*"]

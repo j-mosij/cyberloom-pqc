@@ -1,0 +1,8 @@
+Cyberloom PQC
+Copyright (c) 2026 j-mosij (https://github.com/j-mosij)
+
+CC BY-NC-ND 4.0 — Attribution required; NonCommercial; NoDerivatives.
+
+Source: https://github.com/j-mosij/cyberloom-pqc
+
+Private key material must never appear in public forks. Hybrid seals publish only public keys, ciphertexts, and MAC tags.
